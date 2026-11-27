@@ -1,94 +1,71 @@
+<!-- Custom visual assets are kept in this repository; no external widget servers required. -->
 <p align="center">
-  <img src="./assets/profile-banner.png" alt="Gauri Khandelwal — building thoughtful interfaces and exploring what AI can make possible" width="100%" />
+  <img src="./assets/hello-gauri.gif" width="100%" alt="Hi, I'm Gauri Khandelwal. Creative developer, CS Honors at GLA University. Web development, AI, and a little creativity. Decorative stars and orbiting dots animate gently." />
 </p>
 
 <p align="center">
-  <b>Computer Science (Honors) @ GLA University</b><br />
-  Aspiring Full-Stack &amp; AI Developer · Curious by nature, creative by choice.
+  <a href="https://gauri-khandelwal.netlify.app/"><img src="./assets/portfolio-link.png" width="31%" alt="View portfolio" /></a>
+  <a href="https://www.linkedin.com/in/gauri-khandelwal-8a7200368/"><img src="./assets/linkedin-link.png" width="31%" alt="Connect on LinkedIn" /></a>
+  <a href="mailto:Khandelwalgauri2006@gmail.com"><img src="./assets/email-link.png" width="31%" alt="Email Gauri" /></a>
+</p>
+
+<br />
+
+<img src="./assets/about.png" width="100%" alt="01 — A little about my world. Curious mind. Creative heart. Developer in the making." />
+
+<p align="center">
+  I'm <b>Gauri</b>, a <b>B.Tech Computer Science (Honors)</b> student at <b>GLA University</b>.<br />
+  I love turning ideas into beautiful interfaces and useful applications —<br />
+  with a growing curiosity for the possibilities of <b>AI</b>.
 </p>
 
 <p align="center">
-  <a href="https://gauri-khandelwal.netlify.app/"><img src="https://img.shields.io/badge/PORTFOLIO-F0ACC7?style=for-the-badge&amp;logo=netlify&amp;logoColor=201A28" alt="Visit my portfolio" /></a>
-  <a href="https://www.linkedin.com/in/gauri-khandelwal-8a7200368/"><img src="https://img.shields.io/badge/LINKEDIN-CDB8F0?style=for-the-badge" alt="Connect on LinkedIn" /></a>
-  <a href="mailto:Khandelwalgauri2006@gmail.com"><img src="https://img.shields.io/badge/LET'S_TALK-E6DAEB?style=for-the-badge&amp;logo=gmail&amp;logoColor=201A28" alt="Email Gauri" /></a>
+  <code>creative by choice</code> &nbsp; <code>curious by nature</code> &nbsp; <code>learning by building</code>
+</p>
+
+<br />
+
+<img src="./assets/work.png" width="100%" alt="02 — Ideas, turned into projects. Selected work." />
+
+<p align="center">
+  <a href="https://github.com/gaurikh09/Bangla_LLM"><img src="./assets/project-bangla.png" width="49%" alt="Bangla Headline Generator: multilingual headline generation using mT5, Python, PyTorch, and FastAPI. Open repository." /></a>
+  <a href="https://github.com/gaurikh09/truth-compass"><img src="./assets/project-factguard.png" width="49%" alt="FactGuard AI: article analysis, screenshot OCR, and claim-level fact checking with React, TypeScript, and Supabase. Open repository." /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/gaurikh09/time-table-scheduler"><img src="./assets/project-scheduler.png" width="49%" alt="University Timetable Scheduler: constraint-based scheduling with Django, OR-Tools, and Python. Open repository." /></a>
+  <a href="https://github.com/gaurikh09/Portfolio"><img src="./assets/project-portfolio.png" width="49%" alt="My Creative Corner: a responsive, interactive portfolio using HTML, CSS, JavaScript, and Three.js. Open source code." /></a>
 </p>
 
 <p align="center">
-  <a href="#a-little-about-me">About</a> &nbsp; / &nbsp;
-  <a href="#selected-work">Selected work</a> &nbsp; / &nbsp;
-  <a href="#my-toolkit">Toolkit</a> &nbsp; / &nbsp;
-  <a href="#what-im-exploring">Learning</a>
+  <a href="https://gauri-khandelwal.netlify.app/"><b>Visit my portfolio ↗</b></a> &nbsp; · &nbsp;
+  <a href="https://github.com/gaurikh09?tab=repositories">Explore all repositories ↗</a>
 </p>
 
----
+<br />
 
-### A little about me
+<img src="./assets/tools.png" width="100%" alt="03 — My creative toolkit. Different tools. One goal: build something useful." />
 
-Hi, I'm **Gauri**. I love the part where an idea becomes something you can actually use — an interface that feels right, an app that solves a problem, or an AI experiment that opens up a new possibility.
+<img src="./assets/toolkit.png" width="100%" alt="Tools I use and explore. Frontend: HTML, CSS, JavaScript, React, TypeScript, Tailwind. Backend: Python, Flask, Django, FastAPI, Supabase. AI: PyTorch, Hugging Face Transformers, mT5. Everyday: Java, Git, GitHub, VS Code, Figma." />
 
-I'm studying **B.Tech in Computer Science (Honors) at GLA University**, building my skills across web development and AI, and strengthening my problem-solving foundations with Java.
+<details>
+<summary><b>A little more about what I'm learning ↗</b></summary>
+<br />
 
-**What I care about:** thoughtful design, practical applications, and learning by building.
+- **Full-stack development** — connecting thoughtful interfaces with useful backend features.
+- **Applied AI & NLP** — exploring language models through projects like the [Bangla Headline Generator](https://github.com/gaurikh09/Bangla_LLM).
+- **Problem solving** — strengthening data structures and algorithms with [Java practice](https://github.com/gaurikh09/DSA-java).
+- **Creative web experiences** — responsive layouts, web animations, and interactions that feel natural.
 
-### Selected work
+</details>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3>01 &nbsp; Bangla Headline Generator</h3>
-<p>Turning full Bangla news articles into headlines with a fine-tuned multilingual T5 model.</p>
-<p><code>Python</code> <code>PyTorch</code> <code>Transformers</code> <code>FastAPI</code></p>
-<p><a href="https://github.com/gaurikh09/Bangla_LLM"><b>Explore the project →</b></a></p>
-</td>
-<td width="50%" valign="top">
-<h3>02 &nbsp; FactGuard AI</h3>
-<p>A fact-checking web app with article analysis, URL input, screenshot OCR, and claim-level verdicts.</p>
-<p><code>React</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Supabase</code></p>
-<p><a href="https://github.com/gaurikh09/truth-compass"><b>Explore the project →</b></a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>03 &nbsp; University Timetable Scheduler</h3>
-<p>Constraint-based timetable generation with conflict detection and portals for different university roles.</p>
-<p><code>Python</code> <code>Django</code> <code>Google OR-Tools</code> <code>SQLite</code></p>
-<p><a href="https://github.com/gaurikh09/time-table-scheduler"><b>Explore the project →</b></a></p>
-</td>
-<td width="50%" valign="top">
-<h3>04 &nbsp; My Creative Corner</h3>
-<p>A personal portfolio bringing together responsive layouts, interactive details, and Three.js visuals.</p>
-<p><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>Three.js</code></p>
-<p><a href="https://gauri-khandelwal.netlify.app/"><b>Visit the website ↗</b></a> &nbsp; · &nbsp; <a href="https://github.com/gaurikh09/Portfolio">Source code</a></p>
-</td>
-</tr>
-</table>
+<br />
 
-<p align="right"><a href="https://github.com/gaurikh09?tab=repositories">More experiments &amp; repositories →</a></p>
+<a href="mailto:Khandelwalgauri2006@gmail.com"><img src="./assets/footer.png" width="100%" alt="Let's make something thoughtful, together. Good ideas start with a hello. Email Gauri to connect or collaborate." /></a>
 
-### My toolkit
-
-The tools I work with and explore across my projects:
-
-| Area | Technologies |
-| :--- | :--- |
-| **Interfaces** | HTML · CSS · JavaScript · React · TypeScript · Tailwind CSS |
-| **Backend** | Python · Flask · Django · FastAPI |
-| **AI & language** | PyTorch · Hugging Face Transformers · multilingual T5 |
-| **Foundations & tools** | Java · Git · GitHub · VS Code · Figma |
-
-### What I'm exploring
-
-- **From interface to application:** connecting thoughtful frontend experiences to useful backend features.
-- **AI beyond the demo:** learning more about language models and how to bring them into web apps.
-- **Stronger fundamentals:** practicing data structures and algorithms in [Java](https://github.com/gaurikh09/DSA-java).
-- **The details that matter:** web animations, responsive layouts, and interactions that feel natural.
-
----
-
-<div align="center">
-  <h3>Have an idea worth building?</h3>
-  <p>I'd love to connect with people exploring web development, AI, and creative projects.</p>
-  <p><a href="mailto:Khandelwalgauri2006@gmail.com"><b>Say hello ↗</b></a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/gauri-khandelwal-8a7200368/">LinkedIn</a> &nbsp; · &nbsp; <a href="https://www.instagram.com/_khandelwalgauri/">Instagram</a></p>
-  <br />
-  <sub>A little creativity. A lot of curiosity. Always something new to build.</sub>
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/gauri-khandelwal-8a7200368/">LinkedIn</a> &nbsp; / &nbsp;
+  <a href="mailto:Khandelwalgauri2006@gmail.com">Email</a> &nbsp; / &nbsp;
+  <a href="https://www.instagram.com/_khandelwalgauri/">Instagram</a>
+  <br /><br />
+  <sub>Made of curiosity, creativity, and a few too many tabs.</sub>
+</p>
