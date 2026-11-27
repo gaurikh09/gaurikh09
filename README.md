@@ -18,16 +18,12 @@
 
 <img src="./assets/h-work.svg" width="100%" alt="Things I've Built" />
 
-<table>
-<tr>
-<td width="50%"><a href="https://github.com/gaurikh09/Bangla_LLM"><img src="./assets/card-bangla.svg" alt="Bangla Headline Generator" /></a></td>
-<td width="50%"><a href="https://github.com/gaurikh09/truth-compass"><img src="./assets/card-factguard.svg" alt="FactGuard AI" /></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/gaurikh09/time-table-scheduler"><img src="./assets/card-timetable.svg" alt="University Timetable Scheduler" /></a></td>
-<td width="50%"><a href="https://gauri-khandelwal.netlify.app/"><img src="./assets/card-portfolio.svg" alt="Personal Portfolio" /></a></td>
-</tr>
-</table>
+<p align="center">
+<a href="https://github.com/gaurikh09/Bangla_LLM"><img src="./assets/card-bangla.svg" width="48%" alt="Bangla Headline Generator" /></a>
+<a href="https://github.com/gaurikh09/truth-compass"><img src="./assets/card-factguard.svg" width="48%" alt="FactGuard AI" /></a>
+<a href="https://github.com/gaurikh09/time-table-scheduler"><img src="./assets/card-timetable.svg" width="48%" alt="University Timetable Scheduler" /></a>
+<a href="https://gauri-khandelwal.netlify.app/"><img src="./assets/card-portfolio.svg" width="48%" alt="Personal Portfolio" /></a>
+</p>
 
 <p align="right"><a href="https://github.com/gaurikh09?tab=repositories"><b>More projects, experiments & repositories ↗</b></a></p>
 
