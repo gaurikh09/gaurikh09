@@ -25,7 +25,7 @@
 <a href="https://gauri-khandelwal.netlify.app/"><img src="./assets/card-portfolio.svg" width="48%" alt="Personal Portfolio" /></a>
 </p>
 
-<p align="right"><a href="https://github.com/gaurikh09?tab=repositories"><b>More projects, experiments & repositories ↗</b></a></p>
+<p align="center"><a href="https://github.com/gaurikh09?tab=repositories"><img src="./assets/more-projects.svg" width="440" alt="More projects, experiments and repositories" /></a></p>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
