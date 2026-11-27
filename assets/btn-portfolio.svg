@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 64" width="100%"><defs><linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity="0.45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><clipPath id="c"><rect x="4" y="8" width="212" height="48" rx="24"/></clipPath></defs>
+<rect x="4" y="8" width="212" height="48" rx="24" fill="#e8b4d0"/><g clip-path="url(#c)"><rect y="0" width="50" height="64" fill="url(#s)" transform="skewX(-20)"><animate attributeName="x" values="-120;300" dur="3.2s" repeatCount="indefinite"/></rect></g>
+<rect x="4" y="8" width="212" height="48" rx="24" fill="none" stroke="#e8b4d0" stroke-width="1" ></rect>
+
+<text x="98" y="38" text-anchor="middle" font-size="14" font-weight="700" letter-spacing="3" fill="#17131f" font-family="Arial,sans-serif">PORTFOLIO</text>
+<g transform="translate(184 32)"><animateTransform attributeName="transform" type="translate" values="184 32;187 29;184 32" dur="1.6s" repeatCount="indefinite"/><path d="M-6 6 L6 -6 M-1 -6 H6 V1" fill="none" stroke="#17131f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
