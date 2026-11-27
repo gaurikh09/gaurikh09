@@ -1,320 +1,386 @@
-&#x20;\<p align="center">
-&#x20; \<img src="./assets/profile-banner.png" width="100%" alt="Gauri Khandelwal Developer Banner" />
-\</p>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Georgia&size=24&duration=3000&pause=900&color=E8B4D0&center=true&vCenter=true&width=800&lines=Developer+%26+Creative+Thinker;Building+with+Code+%26+Curiosity;Exploring+the+Intersection+of+Web+%26+AI;Turning+Ideas+Into+Experiences](https://readme-typing-svg.demolab.com?font=Georgia\&size=24\&duration=3000\&pause=900\&color=E8B4D0\&center=true\&vCenter=true\&width=800\&lines=Developer+%26+Creative+Thinker;Building+with+Code+%26+Curiosity;Exploring+the+Intersection+of+Web+%26+AI;Turning+Ideas+Into+Experiences)" alt="Typing introduction" />
-\</p>
+<p align="center">
+  <img src="./assets/profile-banner.png" width="100%" alt="Gauri Khandelwal — Developer & Creative Thinker" />
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://gauri-khandelwal.netlify.app](https://gauri-khandelwal.netlify.app)">\<img src="[https://img.shields.io/badge/EXPLORE%20PORTFOLIO-17131F?style=for-the-badge&logo=googlechrome&logoColor=E8B4D0](https://img.shields.io/badge/EXPLORE%20PORTFOLIO-17131F?style=for-the-badge\&logo=googlechrome\&logoColor=E8B4D0)" />\</a>
-&#x20; \<a href="[https://www.linkedin.com/in/gauri-khandelwal-8a7200368/](https://www.linkedin.com/in/gauri-khandelwal-8a7200368/)">\<img src="[https://img.shields.io/badge/LET](https://img.shields.io/badge/LET)'S%20CONNECT-17131F?style=for-the-badge&logo=linkedin&logoColor=CDB8F0" />\</a>
-&#x20; \<a href="mailto\:Khandelwalgauri2006\@gmail.com">\<img src="[https://img.shields.io/badge/SAY%20HELLO-17131F?style=for-the-badge&logo=gmail&logoColor=E8B4D0](https://img.shields.io/badge/SAY%20HELLO-17131F?style=for-the-badge\&logo=gmail\&logoColor=E8B4D0)" />\</a>
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=24&duration=3000&pause=900&color=E8B4D0&center=true&vCenter=true&width=800&lines=Developer+%26+Creative+Thinker;Building+with+Code+%26+Curiosity;Exploring+Web+%26+Artificial+Intelligence;Turning+Ideas+Into+Experiences" alt="Typing introduction" />
+</p>
 
-\<br />
+<p align="center">
+  <a href="https://gauri-khandelwal.netlify.app/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-E8B4D0?style=for-the-badge&labelColor=17131F" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/gauri-khandelwal-8a7200368/">
+    <img src="https://img.shields.io/badge/LINKEDIN-Connect-CDB8F0?style=for-the-badge&labelColor=17131F" alt="LinkedIn" />
+  </a>
+  <a href="mailto:Khandelwalgauri2006@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-Say%20Hello-E6DAEB?style=for-the-badge&labelColor=17131F" alt="Email" />
+  </a>
+</p>
 
-\<p align="center">
-&#x20; \<i>“Somewhere between logic and imagination, things get interesting.”\</i>
-\</p>
+<p align="center">
+  <i>Somewhere between logic and imagination, things get interesting.</i>
+</p>
 
-\<br />
+---
 
-\<div align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0D0B14&height=2&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0D0B14\&height=2\&section=header)" width="100%" />
-\</div>
+<div align="center">
 
-\<table>
-\<tr>
-\<td width="60%" valign="top">
+### `01` — BEHIND THE CODE
 
-## 01 — The human behind the code.
+</div>
 
-Hey, I'm **Gauri Khandelwal**.
+<table>
+<tr>
+<td width="65%" valign="top">
 
-A Computer Science student, developer and creative thinker who enjoys turning ideas into real, working experiences.
+## Hey, I'm Gauri.
 
-I don't just enjoy writing code. I enjoy figuring out how things work, experimenting with different technologies, and making the final result feel thoughtfully designed.
+I'm a Computer Science student, developer and creative thinker who loves turning ideas into real, working experiences.
 
-My interests live somewhere between **software engineering, artificial intelligence and creative frontend development**.
+I enjoy exploring the intersection of **software development, artificial intelligence and creative design** — building applications, experimenting with technologies and making digital experiences that feel as good as they function.
 
-\<br />
+I believe good software isn't just about solving a problem. It's also about how thoughtfully that solution is built.
 
-\<sub>BASED IN INDIA · B.TECH CSE (HONS.) · GLA UNIVERSITY\</sub>
+<br/>
 
-\</td>
-\<td width="40%" valign="middle">
+- 🎓 B.Tech CSE (Honors) — GLA University
+- 💻 Full-Stack Development
+- 🧠 Applied AI & NLP
+- 🎨 Creative UI & Interactive Experiences
+- 🌱 Constantly learning, experimenting & building
 
-\<div align="center">
+</td>
+<td width="35%" valign="middle">
 
-\<img src="[https://skillicons.dev/icons?i=react,python,java&theme=dark](https://skillicons.dev/icons?i=react,python,java\&theme=dark)" />
+<div align="center">
 
-\<br />\<br />
+<img src="https://skillicons.dev/icons?i=java,python,react&theme=dark" />
 
-\<code>curiosity.exe\</code>
+<br/><br/>
 
-\<br />
+<img src="https://img.shields.io/badge/CREATIVITY-17131F?style=flat-square&color=E8B4D0" />
 
-\<code>creativity.dll\</code>
+<img src="https://img.shields.io/badge/CURIOSITY-17131F?style=flat-square&color=CDB8F0" />
 
-\<br />
+<img src="https://img.shields.io/badge/BUILDING-17131F?style=flat-square&color=DFB8E5" />
 
-\<code>ideas → implementation\</code>
+<br/><br/>
 
-\</div>
+<code>ideas → code → experiences</code>
 
-\</td>
-\</tr>
-\</table>
+</div>
 
-\<br />
+</td>
+</tr>
+</table>
 
-\<div align="center">
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0D0B14&height=2&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0D0B14\&height=2\&section=header)" width="100%" />
-\</div>
+---
 
-## 02 — Selected work.
+<div align="center">
 
-\<sub>AN EXPERIMENT IN ENGINEERING, DESIGN & PROBLEM SOLVING.\</sub>
+### `02` — THINGS I'VE BUILT
 
-\<br />
+<sub>SELECTED PROJECTS · EXPERIMENTS · IDEAS BROUGHT TO LIFE</sub>
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+</div>
 
-\<img src="[https://img.shields.io/badge/01-NLP%20%2F%20LANGUAGE%20AI-E8B4D0?style=flat-square&labelColor=17131F](https://img.shields.io/badge/01-NLP%20%2F%20LANGUAGE%20AI-E8B4D0?style=flat-square\&labelColor=17131F)" />
+<br/>
 
-### Bangla Headline Generator
+<table>
+<tr>
+<td width="50%" valign="top">
 
-\<sub>LANGUAGE · GENERATIVE AI\</sub>
+<p align="left">
+<img src="https://img.shields.io/badge/PROJECT%2001-NLP-E8B4D0?style=flat-square&labelColor=17131F" />
+</p>
 
-A multilingual NLP application designed to transform lengthy Bangla news articles into concise headlines using a fine-tuned language model.
+# 🧠 Bangla Headline Generator
 
-- Fine-tuned multilingual T5
-- News headline generation
-- Model evaluation using ROUGE & BLEU
-- FastAPI-powered application
+<sub>LANGUAGE AI · TEXT GENERATION</sub>
 
-\<br />
+Generating concise Bangla news headlines from lengthy articles using a fine-tuned multilingual model.
 
-`Python` `PyTorch` `mT5` `FastAPI`
+**What went into it?**
 
-\<br />
+- Fine-tuned mT5 model
+- Bangla text generation
+- ROUGE & BLEU evaluation
+- API-based application architecture
 
-\<a href="[https://github.com/gaurikh09/Bangla_LLM](https://github.com/gaurikh09/Bangla_LLM)">↗ VIEW PROJECT\</a>
+<br/>
 
-\</td>
+<sub>PYTHON · PYTORCH · TRANSFORMERS · FASTAPI</sub>
 
-\<td width="50%" valign="top">
+<br/><br/>
 
-\<img src="[https://img.shields.io/badge/02-AI%20%2F%20FACT%20ANALYSIS-CDB8F0?style=flat-square&labelColor=17131F](https://img.shields.io/badge/02-AI%20%2F%20FACT%20ANALYSIS-CDB8F0?style=flat-square\&labelColor=17131F)" />
+<a href="https://github.com/gaurikh09/Bangla_LLM">
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-17131F?style=for-the-badge&color=E8B4D0" />
+</a>
 
-### FactGuard AI
+</td>
 
-\<sub>AI · INFORMATION ANALYSIS\</sub>
+<td width="50%" valign="top">
 
-An AI-powered fact-checking application exploring claim analysis, extracted information and evidence-based insights.
+<p align="left">
+<img src="https://img.shields.io/badge/PROJECT%2002-AI%20%2F%20ANALYSIS-CDB8F0?style=flat-square&labelColor=17131F" />
+</p>
+
+# 🔎 FactGuard AI
+
+<sub>AI · FACT ANALYSIS · WEB APPLICATION</sub>
+
+An AI-powered fact-checking application designed to analyse claims, extract information and present evidence-based insights.
+
+**What went into it?**
 
 - Text & article URL analysis
-- Screenshot text extraction
-- OCR integration
+- Screenshot OCR
 - Claim-level analysis
+- Evidence-oriented workflow
 
-\<br />
+<br/>
 
-`React` `TypeScript` `Tailwind` `Supabase`
+<sub>REACT · TYPESCRIPT · TAILWIND · SUPABASE</sub>
 
-\<br />
+<br/><br/>
 
-\<a href="[https://github.com/gaurikh09/truth-compass](https://github.com/gaurikh09/truth-compass)">↗ VIEW PROJECT\</a>
+<a href="https://github.com/gaurikh09/truth-compass">
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-17131F?style=for-the-badge&color=CDB8F0" />
+</a>
 
-\</td>
-\</tr>
+</td>
+</tr>
 
-\<tr>
-\<td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
-\<img src="[https://img.shields.io/badge/03-OPTIMIZATION%20%2F%20BACKEND-DFB8E5?style=flat-square&labelColor=17131F](https://img.shields.io/badge/03-OPTIMIZATION%20%2F%20BACKEND-DFB8E5?style=flat-square\&labelColor=17131F)" />
+<p align="left">
+<img src="https://img.shields.io/badge/PROJECT%2003-OPTIMIZATION-DFB8E5?style=flat-square&labelColor=17131F" />
+</p>
 
-### University Timetable Scheduler
+# 🗓️ University Timetable Scheduler
 
-\<sub>OPTIMIZATION · SOFTWARE ENGINEERING\</sub>
+<sub>BACKEND · CONSTRAINT OPTIMIZATION</sub>
 
-A scheduling system designed to generate conflict-free academic timetables through constraint-based optimization.
+A scheduling application designed to generate university timetables while reducing scheduling conflicts through constraint-based optimization.
 
-- CP-SAT constraint solver
+**What went into it?**
+
+- OR-Tools CP-SAT
 - Faculty & batch scheduling
 - Conflict detection
 - Role-based interfaces
 
-\<br />
+<br/>
 
-`Python` `Django` `OR-Tools` `SQLite`
+<sub>PYTHON · DJANGO · OR-TOOLS · SQLITE</sub>
 
-\<br />
+<br/><br/>
 
-\<a href="[https://github.com/gaurikh09/time-table-scheduler](https://github.com/gaurikh09/time-table-scheduler)">↗ VIEW PROJECT\</a>
+<a href="https://github.com/gaurikh09/time-table-scheduler">
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-17131F?style=for-the-badge&color=DFB8E5" />
+</a>
 
-\</td>
+</td>
 
-\<td width="50%" valign="top">
+<td width="50%" valign="top">
 
-\<img src="[https://img.shields.io/badge/04-CREATIVE%20DEVELOPMENT-F0ACC7?style=flat-square&labelColor=17131F](https://img.shields.io/badge/04-CREATIVE%20DEVELOPMENT-F0ACC7?style=flat-square\&labelColor=17131F)" />
+<p align="left">
+<img src="https://img.shields.io/badge/PROJECT%2004-CREATIVE%20DEV-F0ACC7?style=flat-square&labelColor=17131F" />
+</p>
 
-### Personal Portfolio
+# 🌐 Personal Portfolio
 
-\<sub>FRONTEND · CREATIVE CODING\</sub>
+<sub>FRONTEND · CREATIVE DEVELOPMENT</sub>
 
-A digital space to showcase my work, explore motion design and experiment with visually engaging interfaces.
+A digital space showcasing my work, visual experiments and interest in interactive web experiences.
+
+**What went into it?**
 
 - Three.js visual effects
-- Scroll-based animations
-- Theme switching
-- Responsive experience
+- Scroll animations
+- Responsive design
+- Interactive visual elements
 
-\<br />
+<br/>
 
-`JavaScript` `CSS` `Three.js` `HTML`
+<sub>HTML · CSS · JAVASCRIPT · THREE.JS</sub>
 
-\<br />
+<br/><br/>
 
-\<a href="[https://gauri-khandelwal.netlify.app/](https://gauri-khandelwal.netlify.app/)">↗ VISIT WEBSITE\</a> · \<a href="[https://github.com/gaurikh09/Portfolio](https://github.com/gaurikh09/Portfolio)">SOURCE\</a>
+<a href="https://gauri-khandelwal.netlify.app/">
+<img src="https://img.shields.io/badge/VISIT%20PORTFOLIO-17131F?style=for-the-badge&color=F0ACC7" />
+</a>
 
-\</td>
-\</tr>
-\</table>
+<a href="https://github.com/gaurikh09/Portfolio">
+<img src="https://img.shields.io/badge/SOURCE%20CODE-17131F?style=for-the-badge&color=F0ACC7" />
+</a>
 
-\<br />
+</td>
+</tr>
+</table>
 
-\<div align="center">
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0D0B14&height=2&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0D0B14\&height=2\&section=header)" width="100%" />
-\</div>
+<p align="right">
+<a href="https://github.com/gaurikh09?tab=repositories">
+<b>More projects, experiments & repositories ↗</b>
+</a>
+</p>
 
-## 03 — My creative toolkit.
+---
 
-\<sub>TECHNOLOGIES I USE, BUILD WITH, AND KEEP EXPLORING.\</sub>
+<div align="center">
 
-\<br />
+### `03` — MY TOOLKIT
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+<sub>TECHNOLOGIES I USE AND CONTINUE TO EXPLORE</sub>
 
-### ◈ Frontend
+<br/><br/>
 
-\<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind&theme=dark&perline=3](https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind\&theme=dark\&perline=3)" />
+</div>
 
-\</td>
-\<td width="50%" valign="top">
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
 
-### ◈ Backend
+### FRONTEND
 
-\<img src="[https://skillicons.dev/icons?i=python,django,flask,fastapi,supabase,sqlite&theme=dark&perline=3](https://skillicons.dev/icons?i=python,django,flask,fastapi,supabase,sqlite\&theme=dark\&perline=3)" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind&theme=dark&perline=3" />
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
+<sub>Interfaces · Responsive design · Interactions</sub>
 
-### ◈ AI & Machine Learning
+</td>
 
-\<img src="[https://skillicons.dev/icons?i=pytorch,python&theme=dark](https://skillicons.dev/icons?i=pytorch,python\&theme=dark)" />
+<td width="50%" align="center" valign="top">
 
-\<br />
+### BACKEND
 
-\<sub>Transformers · NLP · Model experimentation\</sub>
+<img src="https://skillicons.dev/icons?i=python,django,flask,fastapi,supabase,sqlite&theme=dark&perline=3" />
 
-\</td>
-\<td width="50%" valign="top">
+<sub>APIs · Application logic · Databases</sub>
 
-### ◈ Developer essentials
+</td>
+</tr>
 
-\<img src="[https://skillicons.dev/icons?i=java,git,github,vscode,figma&theme=dark&perline=3](https://skillicons.dev/icons?i=java,git,github,vscode,figma\&theme=dark\&perline=3)" />
+<tr>
+<td width="50%" align="center" valign="top">
 
-\</td>
-\</tr>
-\</table>
+### AI & MACHINE LEARNING
 
-\<br />
+<img src="https://skillicons.dev/icons?i=pytorch,python&theme=dark" />
 
-\<div align="center">
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0D0B14&height=2&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0D0B14\&height=2\&section=header)" width="100%" />
-\</div>
+<br/>
 
-## 04 — Beyond the comfort zone.
+<sub>NLP · Transformers · Model experimentation</sub>
 
-\<table>
-\<tr>
-\<td width="33%" valign="top">
+</td>
 
-### `01`
+<td width="50%" align="center" valign="top">
 
-**Engineering**
+### DEVELOPMENT TOOLS
 
-Learning to write better code, solve problems efficiently and understand the systems behind applications.
+<img src="https://skillicons.dev/icons?i=java,git,github,vscode,figma&theme=dark&perline=3" />
 
-\</td>
-\<td width="33%" valign="top">
+<sub>Problem solving · Version control · Design</sub>
 
-### `02`
+</td>
+</tr>
+</table>
 
-**Artificial Intelligence**
+<p align="center">
+<code>Java</code> &nbsp; <code>Python</code> &nbsp; <code>JavaScript</code> &nbsp; <code>React</code> &nbsp; <code>Django</code> &nbsp; <code>FastAPI</code> &nbsp; <code>PyTorch</code>
+</p>
 
-Exploring NLP, language models and building AI that can be useful outside a notebook.
+---
 
-\</td>
-\<td width="33%" valign="top">
+<div align="center">
 
-### `03`
+### `04` — CURRENTLY EXPLORING
 
-**Creative Technology**
+</div>
 
-Experimenting with motion, UI, interactive visuals and the small details people notice.
+<table>
+<tr>
+<td width="33%" valign="top">
 
-\</td>
-\</tr>
-\</table>
+<p align="center">
+<img src="https://img.shields.io/badge/01-17131F?style=flat-square&color=E8B4D0" />
+</p>
 
-\<br />
+### Software Engineering
 
-\<div align="center">
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0D0B14&height=2&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0D0B14\&height=2\&section=header)" width="100%" />
-\</div>
+Strengthening problem-solving skills, Java, DSA and understanding how scalable applications are designed.
 
-## 05 — GitHub, in the making.
+</td>
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=gaurikh09&show_icons=true&hide_border=true&bg_color=0D0B14&title_color=E8B4D0&icon_color=CDB8F0&text_color=C9C1D4&rank_icon=github](https://github-readme-stats.vercel.app/api?username=gaurikh09\&show_icons=true\&hide_border=true\&bg_color=0D0B14\&title_color=E8B4D0\&icon_color=CDB8F0\&text_color=C9C1D4\&rank_icon=github)" width="49%" />
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=gaurikh09&layout=compact&hide_border=true&bg_color=0D0B14&title_color=E8B4D0&text_color=C9C1D4](https://github-readme-stats.vercel.app/api/top-langs/?username=gaurikh09\&layout=compact\&hide_border=true\&bg_color=0D0B14\&title_color=E8B4D0\&text_color=C9C1D4)" width="49%" />
-\</p>
+<td width="33%" valign="top">
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=gaurikh09&theme=dark&hide_border=true&background=0D0B14&ring=E8B4D0&fire=CDB8F0&currStreakLabel=E8B4D0](https://streak-stats.demolab.com?user=gaurikh09\&theme=dark\&hide_border=true\&background=0D0B14\&ring=E8B4D0\&fire=CDB8F0\&currStreakLabel=E8B4D0)" width="90%" />
-\</p>
+<p align="center">
+<img src="https://img.shields.io/badge/02-17131F?style=flat-square&color=CDB8F0" />
+</p>
 
-\<br />
+### Applied AI
 
-\<div align="center">
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0D0B14&height=2&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0D0B14\&height=2\&section=header)" width="100%" />
-\</div>
+Exploring NLP, language models and the process of turning ML experiments into usable applications.
 
-## 06 — Currently loading...
+</td>
 
-```text
-[██████████████████░░]  Learning & experimenting
+<td width="33%" valign="top">
 
-→ Strengthening Java & DSA
-→ Building full-stack applications
-→ Exploring applied AI & NLP
-→ Creating better digital experiences
-```
+<p align="center">
+<img src="https://img.shields.io/badge/03-17131F?style=flat-square&color=DFB8E5" />
+</p>
 
-\<br />
+### Creative Development
 
-\<details> \<summary>\<b>⌁ A glimpse into my developer brain\</b>\</summary>
+Experimenting with UI design, animation, visual storytelling and immersive web experiences.
 
-\<br />
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+### `05` — MY GITHUB UNIVERSE
+
+<sub>EVERY COMMIT IS ANOTHER STEP FORWARD</sub>
+
+</div>
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=gaurikh09&show_icons=true&hide_border=true&bg_color=0D0B14&title_color=E8B4D0&icon_color=CDB8F0&text_color=C9C1D4&rank_icon=github" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gaurikh09&layout=compact&hide_border=true&bg_color=0D0B14&title_color=E8B4D0&text_color=C9C1D4" width="48%" />
+</p>
+
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=gaurikh09&theme=dark&hide_border=true&background=0D0B14&ring=E8B4D0&fire=CDB8F0&currStreakLabel=E8B4D0" width="90%" />
+</p>
+
+<br/>
+
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=gaurikh09&bg_color=0D0B14&color=C9C1D4&line=E8B4D0&point=CDB8F0&area=true&hide_border=true" width="100%" />
+</p>
+
+---
+
+<div align="center">
+
+### `06` — A WORK IN PROGRESS
+
+</div>
+
+<p align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Courier+New&size=16&duration=2500&pause=700&color=CDB8F0&center=true&vCenter=true&width=700&lines=Learning+something+new...;Building+something+useful...;Making+something+beautiful...;Repeat." alt="Currently learning" />
+</p>
+
+<details>
+<summary><b>⌁ A little glimpse into my developer brain</b></summary>
+
+<br/>
 
 ```python
 class Gauri:
@@ -326,53 +392,46 @@ class Gauri:
             "Creative Technology"
         ]
 
-        self.current_mode = "Learning & Building"
+        self.mindset = "Always learning"
 
-    def next_version(self):
-        return "A better version of yesterday."
+    def build(self):
+        return "Ideas + Curiosity + Code"
 ```
 
-\</details>
+</details>
 
-\<br />
+---
 
-\<div align="center">
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0D0B14&height=2&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0D0B14\&height=2\&section=header)" width="100%" />
-\</div>
+<div align="center">
 
-\<br />
+# Let's build something worth sharing.
 
-\<h2 align="center">Have an idea? Let's make it real.\</h2>
+<sub>Interested in technology, creative ideas, collaboration or just having a good conversation? I'm always happy to connect.</sub>
 
-\<p align="center">
-I love connecting with people who are curious about technology,\<br />
-building interesting things, or simply enjoy exchanging ideas.
-\</p>
+<br/><br/>
 
-\<p align="center">
-\<a href="[https://gauri-khandelwal.netlify.app/](https://gauri-khandelwal.netlify.app/)">
-\<img src="[https://img.shields.io/badge/PORTFOLIO-E8B4D0?style=for-the-badge&labelColor=17131F](https://img.shields.io/badge/PORTFOLIO-E8B4D0?style=for-the-badge\&labelColor=17131F)" />
-\</a>
-\<a href="[https://www.linkedin.com/in/gauri-khandelwal-8a7200368/](https://www.linkedin.com/in/gauri-khandelwal-8a7200368/)">
-\<img src="[https://img.shields.io/badge/LINKEDIN-CDB8F0?style=for-the-badge&labelColor=17131F](https://img.shields.io/badge/LINKEDIN-CDB8F0?style=for-the-badge\&labelColor=17131F)" />
-\</a>
-\<a href="mailto\:Khandelwalgauri2006\@gmail.com">
-\<img src="[https://img.shields.io/badge/EMAIL-E6DAEB?style=for-the-badge&labelColor=17131F](https://img.shields.io/badge/EMAIL-E6DAEB?style=for-the-badge\&labelColor=17131F)" />
-\</a>
-\</p>
+<a href="https://gauri-khandelwal.netlify.app/">
+<img src="https://img.shields.io/badge/PORTFOLIO-17131F?style=for-the-badge&color=E8B4D0" />
+</a>
+<a href="https://www.linkedin.com/in/gauri-khandelwal-8a7200368/">
+<img src="https://img.shields.io/badge/LINKEDIN-17131F?style=for-the-badge&color=CDB8F0" />
+</a>
+<a href="mailto:Khandelwalgauri2006@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-17131F?style=for-the-badge&color=DFB8E5" />
+</a>
 
-\<p align="center">
-\<a href="[https://www.instagram.com/\_khandelwalgauri/](https://www.instagram.com/_khandelwalgauri/)">Instagram\</a>
-\&nbsp; ✦ \&nbsp;
-\<a href="[https://github.com/gaurikh09](https://github.com/gaurikh09)">GitHub\</a>
-\&nbsp; ✦ \&nbsp;
-\<a href="[https://gauri-khandelwal.netlify.app/](https://gauri-khandelwal.netlify.app/)">Website\</a>
-\</p>
+<br/><br/>
 
-\<p align="center">
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&customColorList=12,20,24\&height=120\&section=footer)" width="100%" />
-\</p>
+<a href="https://www.instagram.com/_khandelwalgauri/">Instagram</a>
+&nbsp; ✦ &nbsp;
+<a href="https://github.com/gaurikh09">GitHub</a>
+&nbsp; ✦ &nbsp;
+<a href="https://gauri-khandelwal.netlify.app/">Portfolio</a>
 
-\<p align="center">
-\<sub>Designed with intention. Built with curiosity. Still evolving.\</sub>
-\</p>
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=140&section=footer" width="100%" />
+
+<sub>Made with creativity, curiosity & a little bit of caffeine.</sub>
+
+</div>
