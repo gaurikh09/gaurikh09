@@ -41,13 +41,7 @@
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-<div align="center">
-
-### `05` — MY GITHUB UNIVERSE
-
-<sub>EVERY COMMIT IS ANOTHER STEP FORWARD</sub>
-
-</div>
+<img src="./assets/h-universe.svg" width="100%" alt="My GitHub Universe" />
 
 <table align="center">
 <tr>
@@ -68,35 +62,17 @@
 <img src="https://readme-typing-svg.demolab.com?font=Courier+New&size=16&duration=2500&pause=700&color=CDB8F0&center=true&vCenter=true&width=700&lines=Learning+something+new...;Building+something+useful...;Making+something+beautiful...;Repeat." alt="Currently learning" />
 </p>
 
-<details>
-<summary><b>⌁ A little glimpse into my developer brain</b></summary>
+<img src="./assets/brain.svg" width="100%" alt="class Gauri: interests = Web Development, Applied AI, Creative Technology; mindset = Always learning; build() returns Ideas + Curiosity + Code" />
 
-```python
-class Gauri:
-    def __init__(self):
-        self.interests = ["Web Development", "Applied AI", "Creative Technology"]
-        self.mindset = "Always learning"
+<img src="./assets/contact.svg" width="100%" alt="Let's build something worth sharing." />
 
-    def build(self):
-        return "Ideas + Curiosity + Code"
-```
-
-</details>
-
-<div align="center">
-
-# Let's build something worth sharing.
-
-<sub>Interested in technology, creative ideas, collaboration or just a good conversation? I'm always happy to connect.</sub>
-
+<p align="center">
+<a href="https://gauri-khandelwal.netlify.app/"><img src="./assets/btn-portfolio.svg" width="210" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/gauri-khandelwal-8a7200368/"><img src="./assets/btn-linkedin.svg" width="210" alt="LinkedIn" /></a>
+<a href="mailto:Khandelwalgauri2006@gmail.com"><img src="./assets/btn-email.svg" width="210" alt="Email" /></a>
 <br/>
-
-<a href="https://gauri-khandelwal.netlify.app/"><img src="https://img.shields.io/badge/PORTFOLIO-17131F?style=for-the-badge&color=E8B4D0" /></a>
-<a href="https://www.linkedin.com/in/gauri-khandelwal-8a7200368/"><img src="https://img.shields.io/badge/LINKEDIN-17131F?style=for-the-badge&color=CDB8F0" /></a>
-<a href="mailto:Khandelwalgauri2006@gmail.com"><img src="https://img.shields.io/badge/EMAIL-17131F?style=for-the-badge&color=DFB8E5" /></a>
-
-<a href="https://www.instagram.com/_khandelwalgauri/">Instagram</a> &nbsp;✦&nbsp; <a href="https://github.com/gaurikh09">GitHub</a> &nbsp;✦&nbsp; <a href="https://gauri-khandelwal.netlify.app/">Portfolio</a>
-
-</div>
+<a href="https://www.instagram.com/_khandelwalgauri/"><img src="./assets/btn-instagram.svg" width="210" alt="Instagram" /></a>
+<a href="https://github.com/gaurikh09"><img src="./assets/btn-github.svg" width="210" alt="GitHub" /></a>
+</p>
 
 <img src="./assets/footer.svg" width="100%" alt="" />
