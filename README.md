@@ -88,17 +88,19 @@ I believe good software isn't just about solving a problem. It's also about how 
 
 </div>
 
+<table align="center">
+<tr>
+<td width="50%" valign="top"><img src="https://github-readme-stats.vercel.app/api?username=gaurikh09&show_icons=true&hide_border=true&bg_color=0D0B14&title_color=E8B4D0&icon_color=CDB8F0&text_color=C9C1D4&rank_icon=github&card_width=450&line_height=27&show=reviews,discussions_started" width="100%" /></td>
+<td width="50%" valign="top"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gaurikh09&layout=compact&hide_border=true&bg_color=0D0B14&title_color=E8B4D0&text_color=C9C1D4&card_width=450&langs_count=6" width="100%" /></td>
+</tr>
+</table>
+
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=gaurikh09&show_icons=true&hide_border=true&bg_color=0D0B14&title_color=E8B4D0&icon_color=CDB8F0&text_color=C9C1D4&rank_icon=github" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gaurikh09&layout=compact&hide_border=true&bg_color=0D0B14&title_color=E8B4D0&text_color=C9C1D4" width="48%" />
+<img src="https://streak-stats.demolab.com?user=gaurikh09&theme=dark&hide_border=true&background=0D0B14&ring=E8B4D0&fire=CDB8F0&currStreakLabel=E8B4D0&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=C9C1D4&dates=A79FB6" width="100%" />
 </p>
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=gaurikh09&theme=dark&hide_border=true&background=0D0B14&ring=E8B4D0&fire=CDB8F0&currStreakLabel=E8B4D0" width="90%" />
-</p>
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=gaurikh09&bg_color=0D0B14&color=C9C1D4&line=E8B4D0&point=CDB8F0&area=true&hide_border=true" width="100%" />
+<img src="https://ghchart.rshah.org/E8B4D0/gaurikh09" width="85%" alt="Contribution chart" />
 </p>
 
 <p align="center">
