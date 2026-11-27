@@ -12,42 +12,7 @@
 
 <img src="./assets/h-about.svg" width="100%" alt="Behind the Code" />
 
-<table>
-<tr>
-<td width="65%" valign="top">
-
-## Hey, I'm Gauri.
-
-I'm a Computer Science student, developer and creative thinker who loves turning ideas into real, working experiences.
-
-I enjoy exploring the intersection of **software development, artificial intelligence and creative design** — building applications, experimenting with technologies and making digital experiences that feel as good as they function.
-
-I believe good software isn't just about solving a problem. It's also about how thoughtfully that solution is built.
-
-- 🎓 B.Tech CSE (Honors) — GLA University
-- 💻 Full-Stack Development
-- 🧠 Applied AI & NLP
-- 🎨 Creative UI & Interactive Experiences
-- 🌱 Constantly learning, experimenting & building
-
-</td>
-<td width="35%" valign="middle" align="center">
-
-<img src="https://skillicons.dev/icons?i=java,python,react&theme=dark" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/CREATIVITY-17131F?style=flat-square&color=E8B4D0" />
-<img src="https://img.shields.io/badge/CURIOSITY-17131F?style=flat-square&color=CDB8F0" />
-<img src="https://img.shields.io/badge/BUILDING-17131F?style=flat-square&color=DFB8E5" />
-
-<br/><br/>
-
-<code>ideas → code → experiences</code>
-
-</td>
-</tr>
-</table>
+<img src="./assets/about.svg" width="100%" alt="Hey, I'm Gauri — a Computer Science student, developer and creative thinker. B.Tech CSE (Honors) at GLA University · Full-Stack Development · Applied AI and NLP · Creative UI · Always learning." />
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
